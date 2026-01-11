@@ -1,0 +1,4 @@
+Invoking command in '/home/gabale/openarm_ws/build/openarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/gabale/openarm_ws/build/openarm_description -- -j2 -l2
+Invoked command in '/home/gabale/openarm_ws/build/openarm_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/gabale/openarm_ws/build/openarm_description -- -j2 -l2
+Invoking command in '/home/gabale/openarm_ws/build/openarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/gabale/openarm_ws/build/openarm_description
+Invoked command in '/home/gabale/openarm_ws/build/openarm_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/gabale/openarm_ws/build/openarm_description

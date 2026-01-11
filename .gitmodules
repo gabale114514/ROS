@@ -1,0 +1,9 @@
+[submodule "openarm_mujoco"]
+	path = openarm_mujoco
+	url = https://github.com/gabale114514/openarm_mujoco.git
+[submodule "src/openarm_description"]
+	path = src/openarm_description
+	url = https://github.com/gabale114514/openarm_description.git
+[submodule "src/openarm_hardware"]
+	path = src/openarm_hardware
+	url = https://github.com/gabale114514/openarm_hardware.git

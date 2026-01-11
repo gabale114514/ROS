@@ -1,0 +1,27 @@
+running egg_info
+writing ../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/PKG-INFO
+writing dependency_links to ../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/dependency_links.txt
+writing entry points to ../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/entry_points.txt
+writing requirements to ../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/requires.txt
+writing top-level names to ../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/top_level.txt
+reading manifest file '../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/SOURCES.txt'
+writing manifest file '../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+copying openarm_joint_state_pkg/openarm_grasp_banana.py -> /home/gabale/openarm_ws/build/openarm_joint_state_pkg/build/lib/openarm_joint_state_pkg
+copying openarm_joint_state_pkg/banana_detection_sim.py -> /home/gabale/openarm_ws/build/openarm_joint_state_pkg/build/lib/openarm_joint_state_pkg
+running install
+running install_lib
+copying /home/gabale/openarm_ws/build/openarm_joint_state_pkg/build/lib/openarm_joint_state_pkg/openarm_grasp_banana.py -> /home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/python3.10/site-packages/openarm_joint_state_pkg
+copying /home/gabale/openarm_ws/build/openarm_joint_state_pkg/build/lib/openarm_joint_state_pkg/banana_detection_sim.py -> /home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/python3.10/site-packages/openarm_joint_state_pkg
+byte-compiling /home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/python3.10/site-packages/openarm_joint_state_pkg/openarm_grasp_banana.py to openarm_grasp_banana.cpython-310.pyc
+byte-compiling /home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/python3.10/site-packages/openarm_joint_state_pkg/banana_detection_sim.py to banana_detection_sim.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/python3.10/site-packages/openarm_joint_state_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info to /home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/python3.10/site-packages/openarm_joint_state_pkg-0.0.0-py3.10.egg-info
+running install_scripts
+Installing banana_detection_sim script to /home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/openarm_joint_state_pkg
+Installing banana_grasper script to /home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/openarm_joint_state_pkg
+Installing joint_state_subscriber script to /home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/openarm_joint_state_pkg
+writing list of installed files to '/home/gabale/openarm_ws/build/openarm_joint_state_pkg/install.log'

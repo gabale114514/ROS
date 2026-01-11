@@ -1,0 +1,32 @@
+[2.858s] Invoking command in '/home/gabale/openarm_ws/src/openarm_joint_state_pkg': PYTHONPATH=/home/gabale/openarm_ws/build/openarm_joint_state_pkg/prefix_override:/home/gabale/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/openarm_joint_state_pkg build --build-base /home/gabale/openarm_ws/build/openarm_joint_state_pkg/build install --record /home/gabale/openarm_ws/build/openarm_joint_state_pkg/install.log --single-version-externally-managed install_data
+[3.208s] running egg_info
+[3.209s] writing ../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/PKG-INFO
+[3.213s] writing dependency_links to ../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/dependency_links.txt
+[3.213s] writing entry points to ../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/entry_points.txt
+[3.213s] writing requirements to ../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/requires.txt
+[3.213s] writing top-level names to ../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/top_level.txt
+[3.218s] reading manifest file '../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/SOURCES.txt'
+[3.219s] writing manifest file '../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info/SOURCES.txt'
+[3.219s] running build
+[3.220s] running build_py
+[3.221s] copying openarm_joint_state_pkg/banana_detection_sim.py -> /home/gabale/openarm_ws/build/openarm_joint_state_pkg/build/lib/openarm_joint_state_pkg
+[3.221s] copying openarm_joint_state_pkg/demo.py -> /home/gabale/openarm_ws/build/openarm_joint_state_pkg/build/lib/openarm_joint_state_pkg
+[3.222s] copying openarm_joint_state_pkg/get_poses.py -> /home/gabale/openarm_ws/build/openarm_joint_state_pkg/build/lib/openarm_joint_state_pkg
+[3.222s] running install
+[3.223s] running install_lib
+[3.224s] copying /home/gabale/openarm_ws/build/openarm_joint_state_pkg/build/lib/openarm_joint_state_pkg/banana_detection_sim.py -> /home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/python3.10/site-packages/openarm_joint_state_pkg
+[3.225s] copying /home/gabale/openarm_ws/build/openarm_joint_state_pkg/build/lib/openarm_joint_state_pkg/demo.py -> /home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/python3.10/site-packages/openarm_joint_state_pkg
+[3.225s] copying /home/gabale/openarm_ws/build/openarm_joint_state_pkg/build/lib/openarm_joint_state_pkg/get_poses.py -> /home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/python3.10/site-packages/openarm_joint_state_pkg
+[3.226s] byte-compiling /home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/python3.10/site-packages/openarm_joint_state_pkg/banana_detection_sim.py to banana_detection_sim.cpython-310.pyc
+[3.229s] byte-compiling /home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/python3.10/site-packages/openarm_joint_state_pkg/demo.py to demo.cpython-310.pyc
+[3.232s] byte-compiling /home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/python3.10/site-packages/openarm_joint_state_pkg/get_poses.py to get_poses.cpython-310.pyc
+[3.232s] running install_data
+[3.235s] running install_egg_info
+[3.236s] removing '/home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/python3.10/site-packages/openarm_joint_state_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[3.240s] Copying ../../build/openarm_joint_state_pkg/openarm_joint_state_pkg.egg-info to /home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/python3.10/site-packages/openarm_joint_state_pkg-0.0.0-py3.10.egg-info
+[3.244s] running install_scripts
+[3.305s] Installing banana_detection_sim script to /home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/openarm_joint_state_pkg
+[3.305s] Installing banana_grasper script to /home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/openarm_joint_state_pkg
+[3.306s] Installing joint_state_subscriber script to /home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/openarm_joint_state_pkg
+[3.306s] writing list of installed files to '/home/gabale/openarm_ws/build/openarm_joint_state_pkg/install.log'
+[3.391s] Invoked command in '/home/gabale/openarm_ws/src/openarm_joint_state_pkg' returned '0': PYTHONPATH=/home/gabale/openarm_ws/build/openarm_joint_state_pkg/prefix_override:/home/gabale/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/gabale/openarm_ws/install/openarm_joint_state_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/openarm_joint_state_pkg build --build-base /home/gabale/openarm_ws/build/openarm_joint_state_pkg/build install --record /home/gabale/openarm_ws/build/openarm_joint_state_pkg/install.log --single-version-externally-managed install_data

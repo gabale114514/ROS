@@ -1,0 +1,5 @@
+[console_scripts]
+banana_detection_sim = openarm_joint_state_pkg.banana_detection_sim:main
+banana_grasper = openarm_joint_state_pkg.openarm_grasp_banana:main
+joint_state_subscriber = openarm_joint_state_pkg.openarm_joint_state_subscriber:main
+

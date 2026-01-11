@@ -1,0 +1,75 @@
+[0.023s] Invoking command in '/home/gabale/openarm_ws/build/openarm_moveit_config': AMENT_PREFIX_PATH=/home/gabale/openarm_ws/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabale/openarm_ws/install/openarm_description:/opt/ros/humble /usr/bin/cmake /home/gabale/openarm_ws/src/openarm_moveit_config -DCMAKE_INSTALL_PREFIX=/home/gabale/openarm_ws/install/openarm_moveit_config
+[0.173s] -- The C compiler identification is GNU 11.4.0
+[0.309s] -- The CXX compiler identification is GNU 11.4.0
+[0.324s] -- Detecting C compiler ABI info
+[0.530s] -- Detecting C compiler ABI info - done
+[0.538s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.538s] -- Detecting C compile features
+[0.538s] -- Detecting C compile features - done
+[0.544s] -- Detecting CXX compiler ABI info
+[0.764s] -- Detecting CXX compiler ABI info - done
+[0.769s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.771s] -- Detecting CXX compile features
+[0.771s] -- Detecting CXX compile features - done
+[0.782s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.040s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.285s] -- Configuring done
+[1.292s] -- Generating done
+[1.296s] -- Build files have been written to: /home/gabale/openarm_ws/build/openarm_moveit_config
+[1.311s] Invoked command in '/home/gabale/openarm_ws/build/openarm_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/gabale/openarm_ws/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabale/openarm_ws/install/openarm_description:/opt/ros/humble /usr/bin/cmake /home/gabale/openarm_ws/src/openarm_moveit_config -DCMAKE_INSTALL_PREFIX=/home/gabale/openarm_ws/install/openarm_moveit_config
+[1.312s] Invoking command in '/home/gabale/openarm_ws/build/openarm_moveit_config': AMENT_PREFIX_PATH=/home/gabale/openarm_ws/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabale/openarm_ws/install/openarm_description:/opt/ros/humble /usr/bin/cmake --build /home/gabale/openarm_ws/build/openarm_moveit_config -- -j2 -l2
+[1.420s] Invoked command in '/home/gabale/openarm_ws/build/openarm_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/gabale/openarm_ws/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabale/openarm_ws/install/openarm_description:/opt/ros/humble /usr/bin/cmake --build /home/gabale/openarm_ws/build/openarm_moveit_config -- -j2 -l2
+[1.425s] Invoking command in '/home/gabale/openarm_ws/build/openarm_moveit_config': AMENT_PREFIX_PATH=/home/gabale/openarm_ws/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabale/openarm_ws/install/openarm_description:/opt/ros/humble /usr/bin/cmake --install /home/gabale/openarm_ws/build/openarm_moveit_config
+[1.452s] -- Install configuration: ""
+[1.452s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/ament_index/resource_index/package_run_dependencies/openarm_moveit_config
+[1.454s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/ament_index/resource_index/parent_prefix_path/openarm_moveit_config
+[1.454s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/environment/ament_prefix_path.sh
+[1.458s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/environment/ament_prefix_path.dsv
+[1.458s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/environment/path.sh
+[1.458s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/environment/path.dsv
+[1.458s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/local_setup.bash
+[1.459s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/local_setup.sh
+[1.459s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/local_setup.zsh
+[1.461s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/local_setup.dsv
+[1.462s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/package.dsv
+[1.463s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/ament_index/resource_index/packages/openarm_moveit_config
+[1.464s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/cmake/openarm_moveit_configConfig.cmake
+[1.467s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/cmake/openarm_moveit_configConfig-version.cmake
+[1.467s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/package.xml
+[1.468s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch
+[1.468s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/demo_full.launch.py
+[1.468s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/openarm_gazebo_demo_v2.launch.py
+[1.468s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/demo.launch.py
+[1.471s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/mujoco_demo.launch.py
+[1.471s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/moveit_rviz.launch.py
+[1.473s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/demo_v2.launch.py
+[1.475s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/spawn_controllers.launch.py
+[1.475s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/demo_joint.launch.py
+[1.477s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/move_group.launch.py
+[1.478s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/warehouse_db.launch.py
+[1.479s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/demo_full_V2.launch.py
+[1.480s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/static_virtual_joint_tfs.launch.py
+[1.481s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/rsp.launch.py
+[1.483s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/setup_assistant.launch.py
+[1.485s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config
+[1.485s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm.gazebo.urdf.xacro
+[1.485s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm_bimanual_cam.urdf
+[1.488s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/mujoco_ros2_control_position.xacro
+[1.488s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/joint_limits.yaml
+[1.489s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm.gazebo.ros2_control.xacro
+[1.489s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/mujoco_openarm_bimanual_cam.urdf
+[1.491s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/mujoco_ros2_controllers.yaml
+[1.492s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/kinematics.yaml
+[1.495s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/mujoco_openarm.urdf.xacro
+[1.495s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/sensors_3d.yaml
+[1.498s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/pilz_cartesian_limits.yaml
+[1.498s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm.srdf
+[1.498s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/moveit.rviz
+[1.501s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/mujoco_ros2_control_effort.xacro
+[1.502s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm.urdf.xacro
+[1.502s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/initial_positions.yaml
+[1.503s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/moveit_controllers.yaml
+[1.505s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm.ros2_control.xacro
+[1.506s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/ros2_controllers.yaml
+[1.510s] -- Installing: /home/gabale/openarm_ws/install/openarm_moveit_config/share/openarm_moveit_config/.setup_assistant
+[1.514s] Invoked command in '/home/gabale/openarm_ws/build/openarm_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/gabale/openarm_ws/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/gabale/openarm_ws/install/openarm_description:/opt/ros/humble /usr/bin/cmake --install /home/gabale/openarm_ws/build/openarm_moveit_config

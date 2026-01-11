@@ -1,0 +1,6 @@
+source;share/openarm_joint_state_pkg/hook/pythonpath.ps1
+source;share/openarm_joint_state_pkg/hook/pythonpath.dsv
+source;share/openarm_joint_state_pkg/hook/pythonpath.sh
+source;share/openarm_joint_state_pkg/hook/ament_prefix_path.ps1
+source;share/openarm_joint_state_pkg/hook/ament_prefix_path.dsv
+source;share/openarm_joint_state_pkg/hook/ament_prefix_path.sh
